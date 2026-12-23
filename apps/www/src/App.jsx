@@ -330,7 +330,7 @@ export default function App() {
                 <textarea className="input textarea" rows="5" value={form.message} onChange={(e) => setForm({ ...form, message: e.target.value })} placeholder="Mô tả yêu cầu của bạn..." required />
               </label>
               <button className="btn btn-primary btn-full" type="submit">Gửi tín hiệu</button>
-              {sent && <div className="form-success">Đã ghi nhận tín hiệu. Bộ phận điều phối sẽ phản hồi qua kênh đã cung cấp. (Demo local)</div>}
+              {sent && <div className="form-success">Đã ghi nhận tín hiệu. Bộ phận điều phối sẽ phản hồi qua kênh đã cung cấp.</div>}
             </form>
           </div>
         </section>
@@ -340,7 +340,7 @@ export default function App() {
         <div className="container footer-inner">
           <div>
             <div className="footer-brand">☢ ASHFALL INSTITUTE</div>
-            <p className="muted">Học viện Tro Tàn — Vùng Xám. Public terminal cho thông tin và tuyển sinh.</p>
+            <p className="muted">Học viện Tro Tàn — Vùng Xám. Cổng thông tin công khai cho tin tức và tuyển sinh.</p>
           </div>
           <div className="footer-right">
             <div className="footer-links">
@@ -349,7 +349,7 @@ export default function App() {
               <a href="#about">Giới thiệu</a>
               <a href="#contact">Liên hệ</a>
             </div>
-            <div className="muted footer-copy">© 2189 Ashfall Institute. Phase 1 / www (mock data).</div>
+            <div className="muted footer-copy">© 2189 Ashfall Institute. All rights reserved.</div>
           </div>
         </div>
       </footer>
