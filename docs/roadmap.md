@@ -1,47 +1,21 @@
-# Roadmap (tuần tự)
+# Roadmap
 
-Dự án được xây theo từng phần. **Không cắm lỗi bảo mật ở các phase đầu.** Cắm lỗi có chủ đích chỉ thực hiện ở Phase 8.
+Mục tiêu: hoàn thiện **một website** trước. Pentest để sau.
 
-## Phase 0 — Khung project (hiện tại)
-- Tạo cấu trúc thư mục và tài liệu.
-- Không Docker, không backend, không 4 site.
-- Đầu ra: `README.md`, `LICENSE`, `.gitignore`, `docs/*`, `apps/www/`.
+## Giai đoạn A — Hoàn thiện website (ưu tiên hiện tại)
+- [x] A0: Khung project + tài liệu
+- [x] A1: Tạo `apps/www` (React + Vite, chạy local)
+- [x] A2: Đổi concept sang **Ashfall Network** (mạng lưới khu trú ẩn tro tàn)
+- [ ] A3: Hoàn thiện nội dung & UI các mục chính
+  - danh sách/trạng thái khu trú ẩn (mock data)
+  - bản tin & cảnh báo
+  - khu vực/bản đồ Vùng Xám (stylized)
+  - hướng dẫn sinh tồn
+  - form liên lạc/cầu cứu (demo)
+- [ ] A4: Chỉnh polish (responsive, accessibility cơ bản, copy, SEO/meta)
+- [ ] A5: Kiểm tra build, dọn code, cập nhật README
 
-## Phase 1 — `apps/www` (public site)
-- React + Vite, chạy local.
-- Trang công khai: landing, bản tin Vùng Xám, tuyển sinh, giới thiệu, liên hệ.
-- Mock data tĩnh, UI/UX phế thổ, responsive.
-- Không có lỗ hổng có chủ đích.
-
-## Phase 2 — `apps/portal`
-- React + Vite, chạy local (port riêng).
-- UI: đăng nhập, hồ sơ, điểm, lịch, thông báo (mock data).
-- Sạch, không cắm lỗi.
-
-## Phase 3 — `apps/dkmh`
-- React + Vite, chạy local.
-- UI: danh sách mô-đun/lớp, lọc, đăng ký/hủy, sĩ số/tín chỉ (mock).
-- Sạch, không cắm lỗi.
-
-## Phase 4 — `apps/courses`
-- React + Vite, chạy local.
-- UI: khóa học, học liệu, nộp bài, thảo luận (mock).
-- Sạch, không cắm lỗi.
-
-## Phase 5 — `api` (backend chung, sạch)
-- NestJS + PostgreSQL.
-- Endpoint: auth, users, profile, grades, courses, classes, enrollments, submissions.
-- Validation, phân quyền server-side đúng, CORS cấu hình đúng.
-
-## Phase 6 — Tích hợp
-- Nối 4 frontend vào `api`.
-- Luồng thật: login/profile/grades/enrollments/submissions.
-
-## Phase 7 — Hạ tầng local
-- Docker Compose + Nginx reverse proxy.
-- Domain local `*.ashfall.local`, bind `127.0.0.1`.
-
-## Phase 8 — Cắm lỗi có chủ đích (sau cùng)
-- Bật `LAB_VULNS=on`.
-- Cắm lỗi theo module: IDOR/mass assignment/broken access control, race condition/bypass logic, upload/XSS, config/CORS/info exposure.
-- Viết `docs/vuln-matrix.md` và kịch bản retest.
+## Giai đoạn B — Pentest (làm sau khi website hoàn chỉnh)
+- Chọn phần phù hợp để cấy lỗi có chủ đích (local/lab only).
+- Viết kịch bản kiểm thử và tài liệu retest.
+- Không thực hiện ở giai đoạn A.

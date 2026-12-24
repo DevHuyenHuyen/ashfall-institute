@@ -1,25 +1,30 @@
-# Tiền đề — ASHFALL INSTITUTE
+# Tiền đề — ASHFALL NETWORK
 
 ## Bối cảnh
-**Năm 2189.** Sau *Đại Sụp Đổ* — chuỗi xung đột tài nguyên, sụp đổ chuỗi cung ứng và bão phóng xạ — các đô thị lớn bị bỏ hoang và trở thành phế thổ. Những vùng còn có thể sinh sống được gọi là **Vùng Xám (The Grey Zone)**: không an toàn, nhưng chưa chết hẳn.
+**Năm 2189.** Sau *Đại Sụp Đổ* — chuỗi xung đột tài nguyên, sụp đổ hạ tầng và bão phóng xạ — các đô thị lớn bị bỏ hoang và trở thành phế thổ. Những vùng còn có thể sinh sống được gọi là **Vùng Xám (The Grey Zone)**: không an toàn, nhưng chưa chết hẳn.
 
-Trong Vùng Xám, tri thức kỹ thuật trở thành tài nguyên sống còn: biết lọc nước, sửa máy phát, xử lý vết thương, và giữ liên lạc vô tuyến đồng nghĩa với việc một khu trú ẩn tồn tại thêm một ngày.
+Giữa tro tàn, các khu trú ẩn (shelter/bunker) tồn tại rời rạc. Mỗi khu có nguồn nước, nhiên liệu, nhân lực và mức nguy hiểm khác nhau. Điều quan trọng nhất để sống sót không chỉ là vật tư, mà là **thông tin**: khu nào còn an toàn, tuyến nào bị nhiễm, ai đang cần hỗ trợ, và nơi nào còn liên lạc được.
 
-## Học viện Tro Tàn
-**ASHFALL INSTITUTE (Học viện Tro Tàn)** được thành lập như một học viện huấn luyện dân sự để giữ cho các khu trú ẩn vận hành. Học viện vận hành theo mô hình trường học: có tuyển sinh, môn học (mô-đun huấn luyện), giảng viên, hồ sơ học viên, điểm đánh giá năng lực, và hệ thống học liệu.
+## Mạng lưới Ashfall
+**ASHFALL NETWORK** là cổng thông tin công khai của mạng lưới khu trú ẩn Vùng Xám. Website này đóng vai trò như một bảng điều phối chung:
+- công bố tình trạng các khu trú ẩn;
+- phát bản tin và cảnh báo nguy hiểm;
+- cung cấp thông tin hướng dẫn sinh tồn cơ bản;
+- tiếp nhận tín hiệu liên lạc/cầu cứu/đăng ký cộng tác.
 
 ## Tông giọng & hình ảnh
-- **Tông giọng:** nghiêm túc, thực dụng, kiểu tài liệu/bản tin sinh tồn; vẫn giữ cảm giác “cổng thông tin trường học”.
-- **Hình ảnh:** phế thổ viễn tưởng — kim loại han gỉ, bê tông nứt, tro bụi, ánh amber cảnh báo, xanh độc phát quang nhẹ, bản đồ khu trú ẩn, dấu hiệu bức xạ.
-- **Nguyên tắc UI:** đẹp nhưng dùng được (readable, rõ trạng thái, responsive).
+- **Tông giọng:** thực dụng, rõ ràng, kiểu thông báo sinh tồn; như một website dịch vụ công cộng trong bối cảnh hậu tận thế.
+- **Hình ảnh:** phế thổ viễn tưởng — kim loại han gỉ, bê tông nứt, tro bụi, amber cảnh báo, xanh tín hiệu, bản đồ khu vực, ký hiệu bức xạ.
+- **Nguyên tắc UI:** đẹp nhưng dùng được (dễ đọc, rõ trạng thái, responsive).
 
-## Các khu vực hệ thống (mô phỏng web trường học)
-- **www (Public Terminal):** trang công khai cho người ngoài khu trú ẩn — bản tin Vùng Xám, thông báo cảnh báo, tuyển sinh, giới thiệu học viện.
-- **portal (Citizen Portal):** cổng cho học viên/giảng viên/cán bộ — hồ sơ, bảng điểm, lịch, thông báo cá nhân.
-- **dkmh (Module Registry):** đăng ký mô-đun huấn luyện — sĩ số lớp, tín chỉ sinh tồn, tiên quyết.
-- **courses (Archive Node / LMS):** kho học liệu và nộp bài nhiệm vụ.
+## Đối tượng sử dụng
+- Người sống sót đang tìm khu trú ẩn.
+- Điều phối viên khu trú ẩn phát thông báo công khai.
+- Đội trinh sát/tiếp tế theo dõi tình trạng khu vực.
+- Cộng tác viên kỹ thuật/y tế muốn đăng ký hỗ trợ.
 
-## Mẫu dữ liệu (định hướng)
-- **Mô-đun:** Sinh tồn học cơ bản, Cơ khí phế liệu, Y thuật dã chiến, Truyền tin vô tuyến, Bản đồ & Trinh sát, Lọc nước & Môi trường.
-- **Vai trò:** Học viên (student), Giảng viên (teacher), Cán bộ vận hành (admin).
-- **Trạng thái:** OPEN / LOCKED / RADIATION ALERT / FULL / REGISTERED.
+## Dữ liệu & nội dung (định hướng)
+- **Khu trú ẩn:** mã khu, tên, khu vực, dân số, tình trạng, mức tài nguyên, liên lạc.
+- **Trạng thái:** ỔN ĐỊNH / CẢNH BÁO / QUÁ TẢI / MẤT LIÊN LẠC.
+- **Bản tin:** cảnh báo bức xạ, bão tro, tuyến tiếp tế, thay đổi trạng thái khu trú ẩn.
+- **Hướng dẫn:** lọc nước, sơ cứu, an toàn bức xạ, quy tắc liên lạc.

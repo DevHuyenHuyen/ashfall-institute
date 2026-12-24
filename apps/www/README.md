@@ -1,7 +1,7 @@
-# ASHFALL WWW (Phase 1)
+# ASHFALL NETWORK — www
 
-Trang công khai của ASHFALL INSTITUTE (Học viện Tro Tàn).
-React + Vite, mock data, không backend, không Docker.
+Trang web công khai của mạng lưới khu trú ẩn Ashfall (Vùng Xám).
+React + Vite, dữ liệu mẫu (mock data), chạy local.
 
 ## Chạy local
 ```bash
